@@ -328,7 +328,7 @@ left4dead2/cfg/sourcemod/l4d2_hunter_lunge_shove_fix.cfg
 ## 目录结构
 
 ```text
-修复Hunter被虚推秒杀的BUG/
+Hunter-Virtual-Shove-Fix/
 ├── README.md
 ├── LICENSE
 ├── THIRD_PARTY_NOTICES.md

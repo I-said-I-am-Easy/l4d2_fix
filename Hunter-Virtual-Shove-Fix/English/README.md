@@ -284,7 +284,7 @@ Requires DHooks and Linux gamedata; Windows is not verified. Its config also use
 ## Directory Layout
 
 ```text
-修复Hunter被虚推秒杀的BUG/
+Hunter-Virtual-Shove-Fix/
 ├── README.md
 ├── LICENSE
 ├── THIRD_PARTY_NOTICES.md

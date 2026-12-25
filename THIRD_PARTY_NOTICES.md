@@ -20,7 +20,7 @@ respective licenses.
 Each fix package carries its own `THIRD_PARTY_NOTICES.md` describing its
 original code, dependencies and gamedata status. Currently:
 
-- [修复Hunter被虚推秒杀的BUG](<修复Hunter被虚推秒杀的BUG/THIRD_PARTY_NOTICES.md>)
+- [Hunter-Virtual-Shove-Fix](<Hunter-Virtual-Shove-Fix/THIRD_PARTY_NOTICES.md>)
 
 Future fixes must keep their own license and third-party notices inside their
 package directory and be listed here.
