@@ -1,0 +1,6 @@
+*.sp linguist-language=SourcePawn
+*.inc linguist-language=SourcePawn
+
+*.smx binary
+*.dll binary
+*.so binary

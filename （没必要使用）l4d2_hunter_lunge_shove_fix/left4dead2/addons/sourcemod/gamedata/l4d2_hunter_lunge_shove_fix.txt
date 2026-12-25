@@ -1,0 +1,45 @@
+// ============================================================================
+//  l4d2_hunter_lunge_shove_fix.txt
+//
+//  CTerrorPlayer::OnLungedInto(CTerrorPlayer *victim)
+//  签名来源：All_round_record.txt（同一服务端函数）。
+//  本插件仅验证了 Linux 签名；Windows 模式仅保留作参考，未在本插件上单独验证。
+//    - Linux  : @_ZN13CTerrorPlayer12OnLungedIntoEPS_（已验证）
+//    - Windows: 113 字节共享模式（未在本插件单独验证，勿直接用于 Windows 生产）
+// ============================================================================
+
+"Games"
+{
+	"left4dead2"
+	{
+		"Functions"
+		{
+			// void CTerrorPlayer::OnLungedInto(CTerrorPlayer *victim)
+			// 非虚函数，thiscall；this = 发起 lunge/pounce 的 Hunter，参数 1 = 目标幸存者。
+			"CTerrorPlayer::OnLungedInto"
+			{
+				"signature"		"CTerrorPlayer::OnLungedInto"
+				"callconv"		"thiscall"
+				"return"		"void"
+				"this"			"entity"
+				"arguments"
+				{
+					"victim"
+					{
+						"type"	"cbaseentity"
+					}
+				}
+			}
+		}
+
+		"Signatures"
+		{
+			"CTerrorPlayer::OnLungedInto"
+			{
+				"library"	"server"
+				"linux"		"@_ZN13CTerrorPlayer12OnLungedIntoEPS_"
+				"windows"	"\x2A\x2A\x2A\x2A\x2A\x2A\x2A\x2A\x2A\x83\x78\x30\x00\x56\x57\x8B\x7D\x08\x8B\xF1\x0F\x95\xC1\x88\x4D\xFC\x85\xFF\x74\x2A\x8B\xCF\xE8\x2A\x2A\x2A\x2A\x50\xE8\x2A\x2A\x2A\x2A\x83\xC4\x04\x84\xC0\x74\x2A\x80\xBE\x2A\x2A\x2A\x2A\x00\x74\x2A\x8B\x15\x2A\x2A\x2A\x2A\xA1\x2A\x2A\x2A\x2A\xF3\x0F\x10\x42\x2C\xF3\x0F\x58\x40\x0C\xF3\x0F\x11\x87\x2A\x2A\x2A\x2A\x8B\x16\x8B\x42\x2A\x8B\xCE\xFF\xD0\x8B\x08\x89\x8F\x2A\x2A\x2A\x2A\x5F\x5E\x8B\xE5\x5D\xC2\x04\x00"
+			}
+		}
+	}
+}
