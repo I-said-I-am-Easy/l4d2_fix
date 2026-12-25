@@ -284,7 +284,7 @@ Requires DHooks and Linux gamedata; Windows is not verified. Its config also use
 ## Directory Layout
 
 ```text
-l4d2_fix/
+修复Hunter被虚推秒杀的BUG/
 ├── README.md
 ├── LICENSE
 ├── THIRD_PARTY_NOTICES.md
@@ -349,4 +349,4 @@ This shows deduplication working, but also confirms that the first event remains
 
 ## License
 
-This repository is licensed under **GPL-3.0-or-later**. SourceMod plugin components are treated as GPLv3-compatible derivative works; third-party dependencies and signature notes are in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
+This fix package is distributed under the repository's **GPL-3.0-or-later** license. SourceMod plugin components are treated as GPLv3-compatible derivative works; third-party dependencies and signature notes are in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).

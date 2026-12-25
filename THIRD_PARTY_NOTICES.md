@@ -1,6 +1,7 @@
 # Third-Party Notices
 
-This repository is distributed under `GPL-3.0-or-later`. See [LICENSE](LICENSE).
+This repository is a collection of SourcePawn fix plugins for Left 4 Dead 2,
+distributed under `GPL-3.0-or-later`. See [LICENSE](LICENSE).
 
 ## SourceMod plugin components
 
@@ -14,32 +15,28 @@ derivative works. Dependencies such as SourceMod, MetaMod:Source, Left4DHooks,
 DHooks and SDKHooks are not bundled with this repository and remain under their
 respective licenses.
 
-## Original plugin code
+## Fix packages
 
-The following plugins are original work by their authors and are covered by the
-repository GPL license:
+Each fix package carries its own `THIRD_PARTY_NOTICES.md` describing its
+original code, dependencies and gamedata status. Currently:
 
-- `l4d2_virtual_shove_guard` — author: `DeepSeek | Easy`
-- `l4d2_hunter_lunge_shove_fix` — author: `DeepSeek Harness` (reference implementation, not recommended for production)
+- [修复Hunter被虚推秒杀的BUG](<修复Hunter被虚推秒杀的BUG/THIRD_PARTY_NOTICES.md>)
 
-`All_round_record` is mentioned only as an optional consumer of the
-`l4d2_virtual_shove_guard_OnVirtualShoveAllowed` forward. It is not bundled in
-this repository and remains under its own license.
+Future fixes must keep their own license and third-party notices inside their
+package directory and be listed here.
 
 ## Gamedata
 
-- `l4d2_virtual_shove_guard` has no gamedata and does not use engine signatures.
-- `（没必要使用）l4d2_hunter_lunge_shove_fix` includes
-  `l4d2_hunter_lunge_shove_fix.txt` for `CTerrorPlayer::OnLungedInto`.
-  In this bundle, **only the Linux signature was verified**. Windows signatures
-  were not independently verified for this plugin and must not be treated as
-  production-ready.
+Gamedata files, when present, are specific to their fix package and are
+documented in that package's README and `THIRD_PARTY_NOTICES.md`. Engine
+signatures may require separate verification on each platform and game build.
 
 ## Distribution checklist
 
-1. Keep this repository's `LICENSE` and this notice with the software.
-2. Keep original copyright and license notices in third-party files.
-3. Provide the corresponding source for distributed `.smx` files.
-4. Keep modification notices in modified source files.
-5. Do not describe separate third-party components as having a different
+1. Keep the repository's `LICENSE` and this notice with the software.
+2. Keep each fix package's own license and third-party notices with that package.
+3. Keep original copyright and license notices in third-party files.
+4. Provide the corresponding source for distributed `.smx` files.
+5. Keep modification notices in modified source files.
+6. Do not describe separate third-party components as having a different
    license than the one recorded above.

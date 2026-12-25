@@ -64,4 +64,4 @@ left4dead2/cfg/sourcemod/l4d2_virtual_shove_guard.cfg
 
 ## License
 
-本仓库采用 **GPL-3.0-or-later**。第三方说明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
+本修复包随 `l4d2_fix` 仓库采用 **GPL-3.0-or-later**。第三方说明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
